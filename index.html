@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sujan P - IT Student Portfolio</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-code"></i>
+                Sujan P
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#achievements">Achievements</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                
+                <button class="btn ms-3" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Hi, I'm <span class="text-primary">Sujan P</span></h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typing-effect" id="typed-text">Information Technology Student</span>
+                    </h2>
+                    <p class="hero-description">
+                        Motivated IT student with a strong foundation in software engineering, full-stack development, and cybersecurity. 
+                        Passionate about artificial intelligence and networking, contributing to impactful technology projects.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-envelope"></i>
+                            Contact Me
+                        </a>
+                    </div>
+                    <div class="social-links mt-4">
+                        <a href="https://github.com/sujan-2095" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sujan2095" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:Sujanpalanisamy20@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <img src="assets/profile.jpg" alt="Sujan P" class="img-fluid rounded-circle">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2><br>
+            <span class="section-subtitle">My Introduction</span>
+            
+            <div class="row">
+                <div class="col-lg-8">
+                    <p class="about-text">
+                        I am a B.Tech Information Technology student at M Kumarasamy College of Engineering, Tamil Nadu, 
+                        with a passion for technology and innovation. My journey in IT has been focused on developing 
+                        skills in software engineering, full-stack development, and cybersecurity.
+                    </p>
+                    <p class="about-text">
+                        I enjoy working on challenging projects that combine technical skills with creative problem-solving. 
+                        My experience includes developing web applications, implementing machine learning models, and 
+                        creating efficient database management systems.
+                    </p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-sm-6">
+                            <div class="info-item">
+                                <i class="fas fa-calendar-alt text-primary"></i>
+                                <div>
+                                    <strong>Age:</strong> 20
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                                <div>
+                                    <strong>Location:</strong> Karur, Tamil Nadu
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="info-item">
+                                <i class="fas fa-envelope text-primary"></i>
+                                <div>
+                                    <strong>Email:</strong> Sujanpalanisamy20@gmail.com
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="info-item">
+                                <i class="fas fa-phone text-primary"></i>
+                                <div>
+                                    <strong>Phone:</strong> +91-8610477052
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="stat-box">
+                                <div class="stat-number">7.8</div>
+                                <p class="stat-label">CGPA</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-box">
+                                <div class="stat-number">5+</div>
+                                <p class="stat-label">Projects</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-box">
+                                <div class="stat-number">2</div>
+                                <p class="stat-label">Languages</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-box">
+                                <div class="stat-number">4+</div>
+                                <p class="stat-label">Achievements</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2><br>
+            <span class="section-subtitle">My Academic Journey</span>
+            
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-header">
+                        <div>
+                            <h4>B.Tech Information Technology</h4>
+                            <h5>M Kumarasamy College of Engineering, Tamil Nadu</h5>
+                            <p class="education-institution">CGPA: 7.8</p>
+                        </div>
+                        <span class="education-date">2023 - 2027</span>
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-header">
+                        <div>
+                            <h4>Higher Secondary Certificate (HSC)</h4>
+                            <h5>P.A. Vidya Bhavan</h5>
+                            <p class="education-institution">Percentage: 86%</p>
+                        </div>
+                        <span class="education-date">2023</span>
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="education-header">
+                        <div>
+                            <h4>Secondary School Leaving Certificate (SSLC)</h4>
+                            <h5>P.A. Vidya Bhavan</h5>
+                            <p class="education-institution">Status: Passed</p>
+                        </div>
+                        <span class="education-date">2021</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2><br>
+            <span class="section-subtitle">My Technical Expertise</span>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <i class="fas fa-code text-primary me-2"></i>
+                            Programming Languages
+                        </h3>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>Java</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>Python</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>C/C++</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <i class="fas fa-globe text-primary me-2"></i>
+                            Web Development
+                        </h3>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>HTML/CSS</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>JavaScript</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>Flask</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <i class="fas fa-database text-primary me-2"></i>
+                            Database & Tools
+                        </h3>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>SQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>GitHub</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between">
+                                <span>SQLite</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4 mt-4">
+                <div class="col-lg-6">
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <i class="fas fa-cogs text-primary me-2"></i>
+                            Frameworks & Libraries
+                        </h3>
+                        <div class="row g-3">
+                            <div class="col-4">
+                                <div class="framework-item">
+                                    <i class="fab fa-python"></i>
+                                    <span>Flask</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="framework-item">
+                                    <i class="fas fa-eye"></i>
+                                    <span>OpenCV</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="framework-item">
+                                    <i class="fas fa-brain"></i>
+                                    <span>TensorFlow</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="framework-item">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>NumPy</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="framework-item">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Matplotlib</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="skills-category">
+                        <h3 class="skills-title">
+                            <i class="fas fa-heart text-primary me-2"></i>
+                            Areas of Interest
+                        </h3>
+                        <div class="interest-item">
+                            <i class="fas fa-shield-alt text-primary"></i>
+                            <span>Cybersecurity</span>
+                        </div>
+                        <div class="interest-item">
+                            <i class="fas fa-network-wired text-primary"></i>
+                            <span>Networking</span>
+                        </div>
+                        <div class="interest-item">
+                            <i class="fas fa-database text-primary"></i>
+                            <span>Database Management</span>
+                        </div>
+                        <div class="interest-item">
+                            <i class="fas fa-robot text-primary"></i>
+                            <span>Artificial Intelligence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2><br>
+            <span class="section-subtitle">My Recent Work</span>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/project-crms.svg" alt="Crime Record Management System" class="img-fluid">
+                        </div>
+                        <div class="project-header">
+                            <h4>Crime Record Management System</h4>
+                            <div class="project-tech">
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-primary">Flask</span>
+                                <span class="badge bg-primary">SQLite</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            The Crime Record Management System (CRMS) is a web-based application developed using Flask and SQLite to help police departments manage crime-related information more effectively. It allows officers to securely log crime reports, manage offender details, track investigations, and monitor legal proceedings. By replacing manual record-keeping with a digital platform, CRMS ensures better accuracy, faster access to information, and improved case tracking. The system includes modules for user authentication, crime and offender management, legal tracking, and report generation, all secured with role-based access control. It demonstrates the practical use of database management systems in real-world law enforcement scenarios.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/sujan-2095/Crime-Management-System.git" class="btn btn-outline-primary btn-sm">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/project-ocr.svg" alt="AI-Powered Tamil OCR System" class="img-fluid">
+                        </div>
+                        <div class="project-header">
+                            <h4>AI-Powered Tamil OCR System</h4>
+                            <div class="project-tech">
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-primary">Flask</span>
+                                <span class="badge bg-primary">CNN</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            This project focuses on building an AI-powered Optical Character Recognition (OCR) system specifically designed to recognize handwritten Tamil characters. By leveraging Convolutional Neural Networks (CNN) trained on the uTHCD dataset, the system processes scanned or photographed documents to extract and classify Tamil text with high accuracy. Preprocessing techniques such as grayscale conversion, noise removal, and normalization are applied to enhance recognition quality. The system is deployed as a web application using Flask and OpenCV, enabling real-time document digitization for use in government, educational, and archival applications
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/sujan-2095/AI-POWERED-OCR-FOR-EFFICIENT-GOVERNMENT-DOCUMENTATION.git" class="btn btn-outline-primary btn-sm">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/project-emotion.svg" alt="Emotion Detection with Deep Learning" class="img-fluid">
+                        </div>
+                        <div class="project-header">
+                            <h4>Emotion Detection with Deep Learning</h4>
+                            <div class="project-tech">
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-primary">OpenCV</span>
+                                <span class="badge bg-primary">TensorFlow</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            The Emotion Detection project aims to classify human emotions in real-time using deep learning and computer vision. It uses a Convolutional Neural Network (CNN) trained on the FER-2013 dataset to recognize facial expressions such as happiness, sadness, anger, and surprise from live webcam feeds. OpenCV is used for face detection with Haar cascade classifiers, ensuring quick and accurate localization. The system demonstrates strong performance in dynamic environments, with applications in healthcare monitoring, surveillance, and interactive entertainment, highlighting the role of AI in enhancing human-computer interaction.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/sujan-2095/Emotion-Detection-with-Deep-Learning.git" class="btn btn-outline-primary btn-sm">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/project-airline.svg" alt="Airline Reservation System" class="img-fluid">
+                        </div>
+                        <div class="project-header">
+                            <h4>Airline Reservation System</h4>
+                            <div class="project-tech">
+                                <span class="badge bg-primary">Java</span>
+                                <span class="badge bg-primary">Servlets</span>
+                                <span class="badge bg-primary">HTML/CSS</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            The Airline Reservation System is a responsive Java-based web application developed to automate and simplify the process of flight booking and seat management for users and administrators. Built using Java Servlets and Jetty Server, the system integrates CSV files for real-time data handling, allowing dynamic updates to flight information and seat availability. The project follows the Model-View-Controller (MVC) architecture, ensuring modularity, maintainability, and scalability. Users can view available flights, make bookings, and receive immediate confirmation, while administrators can manage flight data with ease. The system’s responsive design ensures compatibility across devices, making it a user-friendly and efficient solution for small-scale airline management.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/sujan-2095/Airline-reservation-System-_-java.git" class="btn btn-outline-primary btn-sm">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/project-slot.svg" alt="Slot Machine Game" class="img-fluid">
+                        </div>
+                        <div class="project-header">
+                            <h4>Slot Machine Game</h4>
+                            <div class="project-tech">
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-primary">CLI</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            The Slot Machine Game project is a Python-based interactive game that explores an unconventional approach to random number generation by using the id() function, which returns the memory address of objects. Designed as part of the Python Programming Cycle 2 review, the project aims to simulate a casino-style slot machine using modular programming principles. It replaces the standard random module with memory reference-based logic to evaluate the feasibility and reliability of such randomness in game development. With user input, emoji-based visual feedback, and dynamic score calculation including bonus mechanisms, the game offers an engaging experience while showcasing how core Python concepts can be innovatively applied.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/sujan-2095/slot-machin-game.git" class="btn btn-outline-primary btn-sm">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2><br>
+            <span class="section-subtitle">My Accomplishments</span>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h4>Smart India Hackathon 2024</h4>
+                        <p>Successfully participated in the national-level hackathon, showcasing innovative solutions and collaborative skills.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Naukri Round 1 - 90.07%</h4>
+                        <p>Achieved exceptional score in competitive assessment, demonstrating strong technical and analytical skills.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>CIT Coding Contest</h4>
+                        <p>Participated in competitive programming contest, showcasing problem-solving abilities and coding expertise.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4>NPTEL - Industry 4.0 & IoT</h4>
+                        <p>Completed comprehensive course with 61% score, gaining insights into modern industrial technologies.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h4>NPTEL - Internet of Things</h4>
+                        <p>Successfully completed IoT course with 79% score, demonstrating understanding of connected technologies.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h4>Git/GitHub Certification</h4>
+                        <p>Completed Simplilearn course on version control, mastering collaborative development practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2><br>
+            <span class="section-subtitle">Get In Touch</span>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h3>Let's Connect!</h3>
+                        <p>I'm always open to discussing new opportunities, collaborations, or just having a conversation about technology.</p>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>Sujanpalanisamy20@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91-8610477052</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Ariyur, Paramathi, Karur – 639 111</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links mt-4">
+                            <a href="https://github.com/sujan2095" class="social-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/sujan-p-041080290" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="mailto:Sujanpalanisamy20@gmail.com" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <form class="contact-form" id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" class="form-control" id="subject" name="subject" required>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2024 Sujan P. All rights reserved.</p>
+                    <p>Made with <i class="fas fa-heart text-danger"></i> using Bootstrap & Custom CSS</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

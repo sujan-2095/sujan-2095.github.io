@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs>
+    <linearGradient id="slotBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9b59b6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8e44ad;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#slotBg)"/>
+  
+  <!-- Slot machine -->
+  <rect x="75" y="40" width="150" height="100" rx="10" fill="#2c3e50"/>
+  <rect x="80" y="45" width="140" height="90" rx="8" fill="#34495e"/>
+  
+  <!-- Reels -->
+  <rect x="90" y="55" width="35" height="70" rx="3" fill="#fff"/>
+  <rect x="132" y="55" width="35" height="70" rx="3" fill="#fff"/>
+  <rect x="175" y="55" width="35" height="70" rx="3" fill="#fff"/>
+  
+  <!-- Slot symbols -->
+  <text x="107" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="20">🎰</text>
+  <text x="149" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="20">🍒</text>
+  <text x="192" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="20">💎</text>
+  
+  <!-- Handle -->
+  <rect x="230" y="70" width="8" height="40" rx="4" fill="#e74c3c"/>
+  <circle cx="234" cy="65" r="8" fill="#c0392b"/>
+  
+  <!-- Title -->
+  <text x="150" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff">Slot Machine</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ecf0f1">Python Game with id() Function</text>
+</svg>

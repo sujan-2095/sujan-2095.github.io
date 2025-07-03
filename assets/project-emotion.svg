@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs>
+    <linearGradient id="emotionBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c0392b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#emotionBg)"/>
+  
+  <!-- Camera/Eye -->
+  <circle cx="100" cy="100" r="40" fill="#2c3e50"/>
+  <circle cx="100" cy="100" r="30" fill="#34495e"/>
+  <circle cx="100" cy="100" r="20" fill="#3498db"/>
+  <circle cx="100" cy="100" r="10" fill="#2980b9"/>
+  
+  <!-- Face outline -->
+  <circle cx="200" cy="100" r="35" fill="#f39c12" opacity="0.8"/>
+  
+  <!-- Happy face -->
+  <circle cx="190" cy="90" r="3" fill="#2c3e50"/>
+  <circle cx="210" cy="90" r="3" fill="#2c3e50"/>
+  <path d="M 185 110 Q 200 120 215 110" stroke="#2c3e50" stroke-width="2" fill="none"/>
+  
+  <!-- Emotion indicators -->
+  <text x="50" y="160" font-family="Arial, sans-serif" font-size="12" fill="#fff">Happy</text>
+  <text x="100" y="160" font-family="Arial, sans-serif" font-size="12" fill="#fff">Sad</text>
+  <text x="150" y="160" font-family="Arial, sans-serif" font-size="12" fill="#fff">Angry</text>
+  <text x="200" y="160" font-family="Arial, sans-serif" font-size="12" fill="#fff">Surprised</text>
+  
+  <!-- Title -->
+  <text x="150" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff">Emotion Detection</text>
+  <text x="150" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ecf0f1">Real-time AI Analysis</text>
+</svg>
