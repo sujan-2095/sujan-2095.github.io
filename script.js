@@ -2,27 +2,27 @@
 const themeToggle = document.getElementById('theme-toggle');
 const body = document.body;
 
-// Check for saved theme preference or default to 'light'
-const currentTheme = localStorage.getItem('theme') || 'light';
+// Check for saved theme preference or default to 'dark'
+const currentTheme = localStorage.getItem('theme') || 'dark';
 
 // Apply saved theme
-if (currentTheme === 'dark') {
-    body.setAttribute('data-theme', 'dark');
+if (currentTheme === 'light') {
+    body.classList.add('light-theme');
+    themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+} else {
     themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
 }
 
 // Theme toggle event listener
 themeToggle.addEventListener('click', () => {
-    const currentTheme = body.getAttribute('data-theme');
-    
-    if (currentTheme === 'dark') {
-        body.removeAttribute('data-theme');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-        localStorage.setItem('theme', 'light');
-    } else {
-        body.setAttribute('data-theme', 'dark');
+    if (body.classList.contains('light-theme')) {
+        body.classList.remove('light-theme');
         themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
         localStorage.setItem('theme', 'dark');
+    } else {
+        body.classList.add('light-theme');
+        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        localStorage.setItem('theme', 'light');
     }
 });
 
@@ -76,11 +76,11 @@ window.addEventListener('scroll', () => {
 // Typing effect animation
 const typedText = document.getElementById('typed-text');
 const textArray = [
-    'Information Technology Student',
+    'Undergraduate IT Student • Full-Stack Developer • AI & OCR Enthusiast',
     'Software Developer',
     'Full Stack Developer',
-    'AI Enthusiast',
-    'Problem Solver'
+    'AI & Machine Learning Enthusiast',
+    'Problem Solver & Innovator'
 ];
 
 let textIndex = 0;
@@ -343,13 +343,32 @@ document.querySelectorAll('.nav-link').forEach(link => {
     });
 });
 
-// Preloader (if needed)
+// Preloader
 window.addEventListener('load', () => {
     const preloader = document.querySelector('.preloader');
     if (preloader) {
-        preloader.style.opacity = '0';
-        setTimeout(() => {
-            preloader.style.display = 'none';
-        }, 500);
+        preloader.classList.add('hidden');
     }
+});
+
+// Scroll to top button
+const scrollTopBtn = document.createElement('button');
+scrollTopBtn.className = 'scroll-top';
+scrollTopBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+scrollTopBtn.setAttribute('aria-label', 'Scroll to top');
+document.body.appendChild(scrollTopBtn);
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+        scrollTopBtn.classList.add('visible');
+    } else {
+        scrollTopBtn.classList.remove('visible');
+    }
+});
+
+scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
 });

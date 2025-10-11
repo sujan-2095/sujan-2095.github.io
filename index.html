@@ -11,8 +11,24 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+    
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <div class="toast-content">
+            <div class="toast-message"></div>
+        </div>
+    </div>
 </head>
 <body>
     <!-- Navigation -->
@@ -66,11 +82,10 @@
                 <div class="col-lg-6">
                     <h1 class="hero-title">Hi, I'm <span class="text-primary">Sujan P</span></h1>
                     <h2 class="hero-subtitle">
-                        <span class="typing-effect" id="typed-text">Information Technology Student</span>
+                        <span class="typing-effect" id="typed-text">Undergraduate IT Student • Full-Stack Developer • AI & OCR Enthusiast</span>
                     </h2>
                     <p class="hero-description">
-                        Motivated IT student with a strong foundation in software engineering, full-stack development, and cybersecurity. 
-                        Passionate about artificial intelligence and networking, contributing to impactful technology projects.
+                        I am a motivated IT undergraduate with strong foundations in software engineering, web development, and machine learning. Passionate about technology, I enjoy creating innovative solutions to real-world problems. I am constantly learning and exploring new tools and frameworks to expand my technical expertise.
                     </p>
                     <div class="hero-buttons">
                         <a href="#contact" class="btn btn-primary btn-lg me-3">
@@ -108,14 +123,10 @@
             <div class="row">
                 <div class="col-lg-8">
                     <p class="about-text">
-                        I am a B.Tech Information Technology student at M Kumarasamy College of Engineering, Tamil Nadu, 
-                        with a passion for technology and innovation. My journey in IT has been focused on developing 
-                        skills in software engineering, full-stack development, and cybersecurity.
+                        I am currently pursuing a B.Tech in Information Technology at M. Kumarasamy College of Engineering, Tamil Nadu, where I focus on software development, full-stack applications, and AI-based solutions. My goal is to combine technical skills with creative problem-solving to deliver impactful projects.
                     </p>
                     <p class="about-text">
-                        I enjoy working on challenging projects that combine technical skills with creative problem-solving. 
-                        My experience includes developing web applications, implementing machine learning models, and 
-                        creating efficient database management systems.
+                        Over the years, I have gained hands-on experience in developing web applications, implementing machine learning models, and designing efficient database systems. I am particularly passionate about AI, OCR technologies, and cybersecurity, and I aim to contribute to technological innovations that improve processes and accessibility.
                     </p>
                     
                     <div class="row mt-4">
@@ -131,7 +142,7 @@
                             <div class="info-item">
                                 <i class="fas fa-map-marker-alt text-primary"></i>
                                 <div>
-                                    <strong>Location:</strong> Karur, Tamil Nadu
+                                    <strong>Location:</strong> Karur, Tamil Nadu, India
                                 </div>
                             </div>
                         </div>
@@ -170,7 +181,7 @@
                         </div>
                         <div class="col-6">
                             <div class="stat-box">
-                                <div class="stat-number">2</div>
+                                <div class="stat-number">2+</div>
                                 <p class="stat-label">Languages</p>
                             </div>
                         </div>
@@ -199,9 +210,10 @@
                     </div>
                     <div class="education-header">
                         <div>
-                            <h4>B.Tech Information Technology</h4>
-                            <h5>M Kumarasamy College of Engineering, Tamil Nadu</h5>
+                            <h4>B.Tech in Information Technology</h4>
+                            <h5>M. Kumarasamy College of Engineering</h5>
                             <p class="education-institution">CGPA: 7.8</p>
+                            <p class="education-details">Developed expertise in programming, web development, AI, and database management. Participated in college projects that demonstrate practical implementation of theoretical concepts.</p>
                         </div>
                         <span class="education-date">2023 - 2027</span>
                     </div>
@@ -216,6 +228,7 @@
                             <h4>Higher Secondary Certificate (HSC)</h4>
                             <h5>P.A. Vidya Bhavan</h5>
                             <p class="education-institution">Percentage: 86%</p>
+                            <p class="education-details">Strong foundation in Mathematics, Physics, and Computer Science, forming the basis for higher education in IT.</p>
                         </div>
                         <span class="education-date">2023</span>
                     </div>
@@ -230,6 +243,7 @@
                             <h4>Secondary School Leaving Certificate (SSLC)</h4>
                             <h5>P.A. Vidya Bhavan</h5>
                             <p class="education-institution">Status: Passed</p>
+                            <p class="education-details">Achieved solid academic results in foundational subjects, providing a base for critical thinking and problem-solving.</p>
                         </div>
                         <span class="education-date">2021</span>
                     </div>
@@ -404,19 +418,31 @@
                         </h3>
                         <div class="interest-item">
                             <i class="fas fa-shield-alt text-primary"></i>
-                            <span>Cybersecurity</span>
+                            <div>
+                                <span>Cybersecurity</span>
+                                <small class="d-block text-muted">Network and system security, ethical hacking</small>
+                            </div>
                         </div>
                         <div class="interest-item">
                             <i class="fas fa-network-wired text-primary"></i>
-                            <span>Networking</span>
+                            <div>
+                                <span>Networking</span>
+                                <small class="d-block text-muted">Network design, protocols, and troubleshooting</small>
+                            </div>
                         </div>
                         <div class="interest-item">
                             <i class="fas fa-database text-primary"></i>
-                            <span>Database Management</span>
+                            <div>
+                                <span>Database Management</span>
+                                <small class="d-block text-muted">Data storage, retrieval, and optimization</small>
+                            </div>
                         </div>
                         <div class="interest-item">
                             <i class="fas fa-robot text-primary"></i>
-                            <span>Artificial Intelligence</span>
+                            <div>
+                                <span>Artificial Intelligence</span>
+                                <small class="d-block text-muted">Machine learning, deep learning, and OCR systems</small>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -445,7 +471,8 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            The Crime Record Management System (CRMS) is a web-based application developed using Flask and SQLite to help police departments manage crime-related information more effectively. It allows officers to securely log crime reports, manage offender details, track investigations, and monitor legal proceedings. By replacing manual record-keeping with a digital platform, CRMS ensures better accuracy, faster access to information, and improved case tracking. The system includes modules for user authentication, crime and offender management, legal tracking, and report generation, all secured with role-based access control. It demonstrates the practical use of database management systems in real-world law enforcement scenarios.
+                            Web-based platform for police departments to manage crime reports, offenders, and investigations. Includes role-based access control for secure information handling.
+                            <br><strong>Impact:</strong> Improves accuracy and accessibility of crime data, reducing manual paperwork.
                         </p>
                         <div class="project-links">
                             <a href="https://github.com/sujan-2095/Crime-Management-System.git" class="btn btn-outline-primary btn-sm">
@@ -470,7 +497,8 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            This project focuses on building an AI-powered Optical Character Recognition (OCR) system specifically designed to recognize handwritten Tamil characters. By leveraging Convolutional Neural Networks (CNN) trained on the uTHCD dataset, the system processes scanned or photographed documents to extract and classify Tamil text with high accuracy. Preprocessing techniques such as grayscale conversion, noise removal, and normalization are applied to enhance recognition quality. The system is deployed as a web application using Flask and OpenCV, enabling real-time document digitization for use in government, educational, and archival applications
+                            AI system recognizing handwritten Tamil characters using CNNs. Supports preprocessing (grayscale conversion, noise removal) for higher recognition accuracy.
+                            <br><strong>Impact:</strong> Digitizes documents efficiently for government, educational, and archival use.
                         </p>
                         <div class="project-links">
                             <a href="https://github.com/sujan-2095/AI-POWERED-OCR-FOR-EFFICIENT-GOVERNMENT-DOCUMENTATION.git" class="btn btn-outline-primary btn-sm">
@@ -495,7 +523,8 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            The Emotion Detection project aims to classify human emotions in real-time using deep learning and computer vision. It uses a Convolutional Neural Network (CNN) trained on the FER-2013 dataset to recognize facial expressions such as happiness, sadness, anger, and surprise from live webcam feeds. OpenCV is used for face detection with Haar cascade classifiers, ensuring quick and accurate localization. The system demonstrates strong performance in dynamic environments, with applications in healthcare monitoring, surveillance, and interactive entertainment, highlighting the role of AI in enhancing human-computer interaction.
+                            Real-time emotion recognition from webcam feeds using CNN trained on FER-2013. Detects emotions like happiness, sadness, anger, and surprise.
+                            <br><strong>Impact:</strong> Applications in healthcare monitoring, surveillance, and interactive software.
                         </p>
                         <div class="project-links">
                             <a href="https://github.com/sujan-2095/Emotion-Detection-with-Deep-Learning.git" class="btn btn-outline-primary btn-sm">
@@ -520,7 +549,8 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            The Airline Reservation System is a responsive Java-based web application developed to automate and simplify the process of flight booking and seat management for users and administrators. Built using Java Servlets and Jetty Server, the system integrates CSV files for real-time data handling, allowing dynamic updates to flight information and seat availability. The project follows the Model-View-Controller (MVC) architecture, ensuring modularity, maintainability, and scalability. Users can view available flights, make bookings, and receive immediate confirmation, while administrators can manage flight data with ease. The system’s responsive design ensures compatibility across devices, making it a user-friendly and efficient solution for small-scale airline management.
+                            Web app for flight booking, seat management, and admin control using MVC architecture. Data is managed via CSV files for dynamic updates.
+                            <br><strong>Impact:</strong> Provides scalable, user-friendly flight management for small airline operators.
                         </p>
                         <div class="project-links">
                             <a href="https://github.com/sujan-2095/Airline-reservation-System-_-java.git" class="btn btn-outline-primary btn-sm">
@@ -544,7 +574,8 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            The Slot Machine Game project is a Python-based interactive game that explores an unconventional approach to random number generation by using the id() function, which returns the memory address of objects. Designed as part of the Python Programming Cycle 2 review, the project aims to simulate a casino-style slot machine using modular programming principles. It replaces the standard random module with memory reference-based logic to evaluate the feasibility and reliability of such randomness in game development. With user input, emoji-based visual feedback, and dynamic score calculation including bonus mechanisms, the game offers an engaging experience while showcasing how core Python concepts can be innovatively applied.
+                            Simulates a slot machine using memory address-based randomness. Features emoji-based feedback and dynamic scoring.
+                            <br><strong>Impact:</strong> Demonstrates creativity in Python programming and alternative approaches to randomness in game design.
                         </p>
                         <div class="project-links">
                             <a href="https://github.com/sujan-2095/slot-machin-game.git" class="btn btn-outline-primary btn-sm">
@@ -562,66 +593,128 @@
     <section id="achievements" class="section">
         <div class="container">
             <h2 class="section-title">Achievements</h2><br>
-            <span class="section-subtitle">My Accomplishments</span>
+            <span class="section-subtitle">Recognitions & Certifications</span>
+            
+            <div class="row g-4">
+                <div class="col-lg-6 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>ISTE Student Membership</h4>
+                        <p class="text-muted">2024–2027</p>
+                        <p>Active member contributing to workshops and tech events.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4>Dr. Kalam Young Achiever Award 2024</h4>
+                        <p>Recognized for academic excellence and innovation in IT.</p>
+                    </div>
+                </div>
+            </div>
+             
+            <div class="section-divider mt-5 mb-4">
+                <h3 class="section-divider-title">
+                    <i class="fas fa-certificate text-primary me-2"></i>
+                    Professional Certifications
+                </h3>
+            </div>
             
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">
-                            <i class="fas fa-trophy"></i>
-                        </div>
-                        <h4>Smart India Hackathon 2024</h4>
-                        <p>Successfully participated in the national-level hackathon, showcasing innovative solutions and collaborative skills.</p>
-                    </div>
-                </div>
-                
-                <div class="col-lg-4 col-md-6">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <h4>Naukri Round 1 - 90.07%</h4>
-                        <p>Achieved exceptional score in competitive assessment, demonstrating strong technical and analytical skills.</p>
-                    </div>
-                </div>
-                
-                <div class="col-lg-4 col-md-6">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h4>CIT Coding Contest</h4>
-                        <p>Participated in competitive programming contest, showcasing problem-solving abilities and coding expertise.</p>
-                    </div>
-                </div>
-                
-                <div class="col-lg-4 col-md-6">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
                             <i class="fas fa-certificate"></i>
                         </div>
-                        <h4>NPTEL - Industry 4.0 & IoT</h4>
-                        <p>Completed comprehensive course with 61% score, gaining insights into modern industrial technologies.</p>
+                        <h4>Introduction to Industry 4.0 and IIoT</h4>
+                        <p class="certificate-issuer">NPTEL</p>
+                        <p class="certificate-score">Score: 66%</p>
+                        <p class="certificate-description">Comprehensive course covering Industry 4.0 concepts and Industrial Internet of Things applications.</p>
+                        <a href="Certificates/Introduction to Industry 4.0 and Industrial Internet of Things .pdf" class="btn btn-outline-primary btn-sm" target="_blank">
+                            <i class="fas fa-file-pdf"></i>
+                            View Certificate
+                        </a>
                     </div>
                 </div>
                 
                 <div class="col-lg-4 col-md-6">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
                             <i class="fas fa-wifi"></i>
                         </div>
-                        <h4>NPTEL - Internet of Things</h4>
-                        <p>Successfully completed IoT course with 79% score, demonstrating understanding of connected technologies.</p>
+                        <h4>Introduction to Internet of Things</h4>
+                        <p class="certificate-issuer">NPTEL</p>
+                        <p class="certificate-score">Score: 77%</p>
+                        <p class="certificate-description">Completed comprehensive IoT course covering fundamentals and practical applications.</p>
+                        <a href="Certificates/Introduction To Internet Of Things.pdf" class="btn btn-outline-primary btn-sm" target="_blank">
+                            <i class="fas fa-file-pdf"></i>
+                            View Certificate
+                        </a>
                     </div>
                 </div>
                 
                 <div class="col-lg-4 col-md-6">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>Oracle Cloud Infrastructure 2025 – AI Foundations Associate</h4>
+                        <p class="certificate-issuer">Oracle</p>
+                        <p class="certificate-description">AI Foundations Associate certification from Oracle Cloud Infrastructure.</p>
+                        <a href="Certificates/Oracle 1.pdf" class="btn btn-outline-primary btn-sm" target="_blank">
+                            <i class="fas fa-file-pdf"></i>
+                            View Certificate
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Data Science & Analytics</h4>
+                        <p class="certificate-issuer">HP LIFE</p>
+                        <p class="certificate-description">Certification in data science principles and analytics techniques.</p>
+                        <a href="Certificates/Data Science & Analytics.pdf" class="btn btn-outline-primary btn-sm" target="_blank">
+                            <i class="fas fa-file-pdf"></i>
+                            View Certificate
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h4>Social Media Marketing</h4>
+                        <p class="certificate-issuer">HP LIFE</p>
+                        <p class="certificate-description">Certification in social media marketing strategies and digital engagement.</p>
+                        <a href="Certificates/Social Media Marketing.pdf" class="btn btn-outline-primary btn-sm" target="_blank">
+                            <i class="fas fa-file-pdf"></i>
+                            View Certificate
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
                             <i class="fab fa-git-alt"></i>
                         </div>
-                        <h4>Git/GitHub Certification</h4>
-                        <p>Completed Simplilearn course on version control, mastering collaborative development practices.</p>
+                        <h4>Git Training Certificate</h4>
+                        <p class="certificate-issuer">Professional Training</p>
+                        <p class="certificate-description">Version control and collaborative development using Git and GitHub.</p>
+                        <a href="Certificates/Git Certificate.pdf" class="btn btn-outline-primary btn-sm" target="_blank">
+                            <i class="fas fa-file-pdf"></i>
+                            View Certificate
+                        </a>
                     </div>
                 </div>
             </div>
@@ -631,14 +724,14 @@
     <!-- Contact Section -->
     <section id="contact" class="section">
         <div class="container">
-            <h2 class="section-title">Contact Me</h2><br>
-            <span class="section-subtitle">Get In Touch</span>
+            <h2 class="section-title">Contact</h2><br>
+            <span class="section-subtitle">Get in Touch</span>
             
             <div class="row g-4">
                 <div class="col-lg-6">
                     <div class="contact-info">
                         <h3>Let's Connect!</h3>
-                        <p>I'm always open to discussing new opportunities, collaborations, or just having a conversation about technology.</p>
+                        <p>I am available for internships, projects, or collaboration opportunities. Feel free to contact me via email, GitHub, or LinkedIn.</p>
                         
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
@@ -730,10 +823,92 @@
         </div>
     </footer>
 
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap JS Bundle with Popper -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+        // Initialize EmailJS with your public key
+        (function() {
+            emailjs.init("YOUR_PUBLIC_KEY"); // Replace with your EmailJS public key
+        })();
+    </script>
     
     <!-- Custom JS -->
     <script src="script.js"></script>
+    
+    <script>
+        // Initialize AOS
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true,
+                mirror: false
+            });
+            
+            // Hide preloader when page is loaded
+            window.addEventListener('load', function() {
+                const preloader = document.querySelector('.preloader');
+                preloader.classList.add('hidden');
+                
+                // Trigger animations after preloader is hidden
+                setTimeout(() => {
+                    document.body.classList.add('loaded');
+                }, 500);
+            });
+            
+            // Add ripple effect to buttons
+            document.querySelectorAll('.btn').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    const x = e.clientX - e.target.getBoundingClientRect().left;
+                    const y = e.clientY - e.target.getBoundingClientRect().top;
+                    
+                    const ripple = document.createElement('span');
+                    ripple.classList.add('ripple');
+                    ripple.style.left = `${x}px`;
+                    ripple.style.top = `${y}px`;
+                    
+                    this.appendChild(ripple);
+                    
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                });
+            });
+            
+            // Show toast notification
+            window.showToast = function(message, type = 'success') {
+                const toast = document.getElementById('toast');
+                const toastMessage = toast.querySelector('.toast-message');
+                const toastIcon = toast.querySelector('i');
+                
+                toastMessage.textContent = message;
+                
+                // Set icon based on type
+                if (type === 'success') {
+                    toastIcon.className = 'fas fa-check-circle';
+                    toast.style.borderLeftColor = 'var(--success-color)';
+                } else if (type === 'error') {
+                    toastIcon.className = 'fas fa-exclamation-circle';
+                    toast.style.borderLeftColor = 'var(--danger-color)';
+                } else if (type === 'info') {
+                    toastIcon.className = 'fas fa-info-circle';
+                    toast.style.borderLeftColor = 'var(--info-color)';
+                }
+                
+                toast.classList.add('show');
+                
+                // Auto hide after 5 seconds
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 5000);
+            };
+        });
+    </script>
 </body>
 </html>
