@@ -1,31 +1,3 @@
-// Theme toggle functionality
-const themeToggle = document.getElementById('theme-toggle');
-const body = document.body;
-
-// Check for saved theme preference or default to 'dark'
-const currentTheme = localStorage.getItem('theme') || 'dark';
-
-// Apply saved theme
-if (currentTheme === 'light') {
-    body.classList.add('light-theme');
-    themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-} else {
-    themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-}
-
-// Theme toggle event listener
-themeToggle.addEventListener('click', () => {
-    if (body.classList.contains('light-theme')) {
-        body.classList.remove('light-theme');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-        localStorage.setItem('theme', 'dark');
-    } else {
-        body.classList.add('light-theme');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-        localStorage.setItem('theme', 'light');
-    }
-});
-
 // Navbar scroll effect
 const navbar = document.getElementById('navbar');
 
